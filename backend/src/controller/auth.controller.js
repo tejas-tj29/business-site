@@ -23,9 +23,16 @@ export const generateAccessAndRefreshTokens = async (adminId) => {
 
 export const registerAdmin = asyncHandler(async (req, res) => {
   try {
-    const { email, password } = req.body;
+    const { email, password, secretKey } = req.body;
 
-    if ([email, password].some((field) => field?.trim() === "")) {
+    if (!secretKey || secretKey !== process.env.ADMIN_SECRET_KEY) {
+            return res.status(403).json({ 
+                success: false, 
+                message: "Unauthorized: Invalid Admin Registration Key!" 
+            });
+    }
+
+    if ([email, password, secretKey].some((field) => field?.trim() === "")) {
       throw new ApiError(400, "All fields are required");
     }
 
