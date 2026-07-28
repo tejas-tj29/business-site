@@ -22,7 +22,7 @@ export default function Footer() {
             <div className="space-y-1">
               <Link to="/" onClick={handleScrollToTop} className="inline-block">
                 <img
-                  src="/Hero/logo.png"
+                  src="/Hero/logo2.png"
                   alt="Sarawagi Enterprises Logo"
                   className="px-20 h-12 w-auto"
                 />

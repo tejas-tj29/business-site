@@ -80,7 +80,7 @@ export default function Navbar() {
               className="flex items-center gap-3 no-underline outline-none"
             >
               <img
-                src="/Hero/logo.png"
+                src="/Hero/logo2.png"
                 alt="SE"
                 className="h-12 w-auto block object-contain mix-blend-multiply"
               />
