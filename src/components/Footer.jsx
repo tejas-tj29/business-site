@@ -19,12 +19,12 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 items-start">
             {/* COLUMN 1: Company Profile & Core Details */}
-            <div className="space-y-4">
+            <div className="space-y-1">
               <Link to="/" onClick={handleScrollToTop} className="inline-block">
                 <img
                   src="/Hero/logo.png"
                   alt="Sarawagi Enterprises Logo"
-                  className="h-15 w-auto object-contain brightness-0 invert opacity-90"
+                  className="px-20 h-12 w-auto"
                 />
               </Link>
 
@@ -32,8 +32,14 @@ export default function Footer() {
                 <p className="flex items-start gap-2">
                   <span className="mt-1 shrink-0">📍</span>
                   <span>
-                    SARAWAGI ENTERPRISES
-                    <br />
+                    <div className="flex items-center gap-1">
+                <span className="text-lg sm:text-xl font-bold text-blue-900 tracking-tight uppercase">
+                  Sarawagi
+                </span>
+                <span className="text-lg sm:text-xl font-bold text-green-700 tracking-tight uppercase">
+                  Enterprises
+                </span>
+              </div>
                     B-14,Begonia Apartment,
                     <br />
                     Ashiana Gardens, Sonari Town, Jamshedpur, East Singhbhum,
@@ -87,7 +93,7 @@ export default function Footer() {
                     href="https://maps.app.goo.gl/tw92sMYVnsJBBvnz9"
                     className="text-[#f7fafc] hover:underline font-semibold text-xs uppercase tracking-wide"
                   >
-                    Map Direction - Warehouse
+                    Map Direction - Works and Godown
                   </a>
                 </p>
               </div>

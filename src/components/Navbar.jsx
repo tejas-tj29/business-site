@@ -84,9 +84,14 @@ export default function Navbar() {
                 alt="SE"
                 className="h-12 w-auto block object-contain mix-blend-multiply"
               />
-              <span className="text-lg sm:text-xl font-bold text-blue-600 tracking-tight uppercase">
-                Sarawagi Enterprises
-              </span>
+              <div className="flex items-center gap-1">
+                <span className="text-lg sm:text-xl font-bold text-blue-900 tracking-tight uppercase">
+                  Sarawagi
+                </span>
+                <span className="text-lg sm:text-xl font-bold text-green-700 tracking-tight uppercase">
+                  Enterprises
+                </span>
+              </div>
             </Link>
 
             {/* 🖥️ DESKTOP NAVIGATION MENU (Hover Activated) */}
@@ -324,7 +329,7 @@ export default function Navbar() {
                 )}
               </div>
 
-               <Link
+              <Link
                 to="/products"
                 onClick={closeAllMenus}
                 className="block py-2.5 px-3 rounded-lg hover:bg-slate-50 hover:text-blue-600 transition-colors"
